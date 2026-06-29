@@ -70,7 +70,6 @@ header {
 .products {
     background-color: white;
     padding: 50px 0;
-    /* transform: translate(0,-220px); */
     padding-top: 90px;
 }
 .products .content {
@@ -78,13 +77,11 @@ header {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    /* align-items: center; */
 }
 .products .card {
     margin: 10px 50px;
     background-color: white;
     width: 250px;
-    /* min-height: 170px; */
     box-shadow: 0 5px 25px rgba(1 1 1 / 15%);
     padding: 30px;
     transition: .7s ease;
@@ -118,11 +115,7 @@ header {
 .service {
     background-color: white;
     width: 100%;
-    min-height: 140vh;
-    margin-bottom: 40px;
-    /* margin-bottom: 30px; */
-    /* padding-bottom: 50px; */
-    /* transform: translate(0,-180px); */
+    margin-bottom: 100px;
 }
 .service .title {
     display: flex;
@@ -131,7 +124,6 @@ header {
     justify-content: center;
     background-color: #eee;
     height: 250px;
-    /* position: relative; */
 }
 .service h1 {
     color: black;
@@ -139,23 +131,16 @@ header {
     margin-top: 0;
     font-size: 8em;
     opacity: .04;
-    /* margin: -50px 0 0 0; */
 }
 .service .title p {
-    /* transform: translate(0,-40px); */
     opacity: .6;
     font-size: 1.2em;
-    /* position: absolute; */
-    /* top: 90px;
-    left: 630px; */
 }
 .service .content {
     padding: 70px 0 0 190px;
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
-    /* margin-left: 80px; */
-    /* align-items: center; */
 }
 .service .card {
     width: 350px;
@@ -177,7 +162,6 @@ header {
     padding-bottom: 20px;
 }
 .service .info {
-    /* transform: translate(100px,-70px); */
     width: 300px;
     padding: 30px 20px 0 0;
 }
@@ -193,7 +177,6 @@ header {
     position: relative;
     margin: 50px 50px;
     z-index: 2;
-    /* transform: translate(150px,120px); */
 }
 .service .image::after{
     content:"";
@@ -209,21 +192,15 @@ header {
     width: 250px;
     height: 200px;
 }
-/* .service .thing {
-    width: 80px;
-    height: 300px;
-    background-color: black;
-    transform: translate(260px,-190px);
-} */
 .portfolio {
-    /* transform: translate(0,-200px); */
     width: 100%;
-    min-height: 120vh;
     background-color: white;
 }
 .portfolio .title {
     text-align: center;
     background-color: #eee;
+    height: 250px;
+    padding-top: 50px;
 }
 .portfolio h1 {
     color: black;
@@ -275,11 +252,8 @@ header {
 .portfolio .buttom {
     width: 100px;
     margin: auto;
-    /* padding-left: 150px; */
     height: 50px;
     background-color: white;
-    /* margin-top: 50px;*/
-    /* margin-left: 700px;  */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -295,18 +269,14 @@ header {
     text-decoration: none;
     color: black;
 }
-.about{
-    min-height: 110vh;
-    /* margin-bottom: 100px; */
-}
 .about .title {
     margin-top: 50px;
     background-color: #eee;
-    min-height: 200px;
-    /* position: relative; */
+    height: 250px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding-top: 30px;
 }
 .about h1 {
     color: black;
@@ -316,13 +286,9 @@ header {
     margin-top: 20px;
 }
 .about .title p {
-    /* transform: translate(0,-40px); */
     opacity: .6;
     font-size: 1.2em;
     margin-top: -20px;
-    /* position: absolute;
-    top: 100px;
-    left: 705px; */
 }
 .about .content {
     display: flex;
@@ -349,12 +315,10 @@ header {
     position: absolute;
     top:-30px;
     right: 110px;
-    /* right: -40px; */
     width: 70px;
     height: 200px;
     border-bottom: solid 50px rgb(6, 226, 193);
     border-left: solid 50px rgb(6, 226, 193);
-    /* background-color: black; */
     z-index: -1;
 }
 .about .details {
@@ -387,7 +351,7 @@ header {
     flex-direction: column;
     align-items: center;
     background-color: #eee;
-    height: 200px;
+    height: 250px;
 }
 .contact .title h1 {
     color: black;
@@ -396,7 +360,6 @@ header {
     margin: 20px 0;
 }
 .contact .title p {
-    /* transform: translate(0,-40px); */
     opacity: .6;
     font-size: 1.2em;
     margin-top: -60px;
@@ -430,8 +393,7 @@ header {
     padding-left: 20px;
 }
 .contact {
-    /* transform: translate(0,-350px); */
-    min-height: 120vh;
+    padding-bottom: 350px;
 }
 footer {
     width: 100%;
@@ -461,32 +423,21 @@ footer p {
     padding: 10px 350px;
     margin-top: -300px;
 }
-/* .branding img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    object-position: 0% 40%;
-} */
 .branding .image{
     background: url(../images/1.png) no-repeat;
     background-position: center;
     background-size: cover;
-    /* width: 700px; */
     min-height: 60vh;
-    /* margin-top: -20px; */
     display: flex;
     justify-content: center;
     align-items: center;
     margin-bottom: 150px;
 }
 .branding .details {
-    /* width: 700px; */
     background-color: white;
-    /* transform: translate(430px,-220px); */
     padding: 30px 0 0 50px;
     width: 650px;
     height: 180px;
-    /* margin-top: 250px; */
     margin-top: -50px;
 }
 .branding .details p {
@@ -520,9 +471,7 @@ footer p {
     justify-content:space-evenly;
     align-items: center;
     padding: 0 100px;
-    /* margin-left: -100px; */
 }
-
 .lorem .details {
     width: 450px;
     margin-right: 150px;
@@ -545,28 +494,31 @@ footer p {
     margin-top: 80px;
 }
 .images2 .image1 img {
-    width: 1200px;
+    max-width: 100%;
     height: 450px;
-    /* margin-left: 250px; */
-    /* margin-bottom: 100px; */
     margin: auto;
-    /* margin-right: 390px; */
+    
+}
+.image1{
+    width: 800px;
+    height: 400px;
+    margin: 50px auto;
+}
+.image1 img{
+    width: 100%;
+    height: 100%;
 }
 .images2 .image1{
     margin-bottom: 100px;
-    /* margin-top: 30px; */
+    margin: 0 150px;
 }
 .images2 .image2 img {
     width: 400px;
     height: 300px;
 }
-/* .images2 .image2{
-    margin-top: 30px;
-} */
 .images2 .image3 img {
     width: 400px;
     height: 300px;
-    /* margin-left: 290px; */
 }
 .image2{
     padding-left: 100px;
@@ -579,12 +531,10 @@ footer p {
 }
 .images2 p{
     width: 350px;
-    /* margin-left: 300px; */
     margin-right: 140px;
     margin-left: 130px;
     display: inline-block;
     padding-bottom: 40px;
-    /* transform: translate(0,-70px); */
     line-height: 30px;
     margin-top: -20px;
 }
@@ -593,7 +543,6 @@ footer p {
 }
 .images2 .image3 p{
     width: 350px;
-    /* margin-left: 150px; */
     margin-left: 100px;
     display: inline-block;
     padding-bottom: 50px;
@@ -610,7 +559,6 @@ footer p {
     opacity: .04;
 }
 .Contact .title p {
-    /* transform: translate(0,-40px); */
     opacity: .6;
     font-size: 1.2em;
 }
@@ -649,7 +597,6 @@ footer p {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* transform: translate(0,30px); */
 }
 .footer2 h3 {
     display:inline-block;
@@ -691,6 +638,15 @@ footer p {
         padding: 0 0 0 50px;
         margin: 0;
     }
+    .service .image{
+        display: none;
+    }
+    .about .image{
+        display: none;
+    }
+    .lorem .box{
+        display: none;
+    }
 }
 @media (max-width:1024px){
     header,.intro{
@@ -728,6 +684,9 @@ footer p {
         padding: 0;
         margin: 0 0 50px 0;
     }
+    .service .content {
+        padding: 40px 0 0 120px;
+    }
 }
 @media (max-width:800px){
     header,.intro{
@@ -751,15 +710,9 @@ footer p {
     .images2 .image2 p{
         padding: 70px 0 0 50px;
     }
-    .images2 .image1{
-    /* margin-bottom: 180px; */
-    /* margin-top: 30px; */
-}
-    /* .image2 .content{
-        display: flex;
-        flex-direction: column;
-        align-self: center;
-    } */
+    .service .content {
+        padding: 0 0 0 180px;
+    }
     .images2 .content{
         display: flex;
         flex-direction: column;
@@ -771,6 +724,16 @@ footer p {
     .image3{
         margin-left: -50px;
         margin-bottom: 30px;
+    }
+    .image1{
+        width: 600px;
+        height: 300px;
+    }
+    .service .title{
+        margin-bottom: 20px;
+    }
+    .service .card{
+        margin-bottom: 10px;
     }
 }
 @media (max-width:600px){
@@ -860,8 +823,23 @@ footer p {
     .lorem .content{
         padding: 0 40px;
     }
+    .image1{
+        width: 400px;
+        height: 200px;
+    }
+    .service .title {
+        height: 150px;
+        margin-top: 0;
+    }
+    .portfolio .title {
+        height: 200px;
+        padding-top: 60px;
+}
+    footer h3{
+        font-size: 15px;
+    }
 } 
-@media (max-width:400px){
+@media (max-width:440px){
     header,.intro{
         padding: 0 70px;
     }
@@ -880,12 +858,6 @@ footer p {
     .portfolio .title h1{
         font-size: 3em;;
     }
-    /* .about .title p{
-        font-size: .5em;;
-    }
-    .about .title h1{
-        font-size: 3em;;
-    } */
     .contact .title p{
         font-size: .8em;;
     }
@@ -920,6 +892,8 @@ footer p {
     }
     .branding .details{
         width: 300px;
+        height: 100px;
+        padding: 20px 40px;
     }
     .lorem .details h3{
         font-size: .8em;
@@ -941,5 +915,48 @@ footer p {
     }
     .end{
         width: 300px;
+    }
+    .service .content {
+        padding: 0 0 0 40px;
+    }
+    .service .title {
+        height: 150px;
+        margin-top: 0;
+        padding-bottom: 30px;
+    }
+    .service .title h1{
+        font-size: 4em;
+    }
+    .service .title p{
+        font-size: .6em;
+    }
+    .portfolio .title{
+        height: 150px;
+    }
+    .portfolio .title h1{
+        font-size: 4em;
+    }
+    .portfolio .title p{
+        font-size: .6em;
+    }
+    .about .title{
+        height: 150px;
+        padding-bottom: 0;
+        padding-top: 0;
+        margin-top: 40px;
+        margin-bottom: 0;
+    }
+    .about .title h1{
+        font-size: 5em;
+    }
+    .about .title p{
+        font-size: .7em;
+    }
+    .about .details{
+        margin-top: -40px;
+        padding-left: 10px;
+    }
+    footer h3{
+        font-size: 12px;
     }
 } 
