@@ -827,7 +827,7 @@ footer p {
         font-size: .7em;
     }
     .service .content{
-        padding: 40px 0 0 50px;
+        padding: 40px 0 0 30px;
     }
     .portfolio .title p{
         font-size: .5em;;
@@ -891,7 +891,8 @@ footer p {
         width: 300px;
     }
     .service .content {
-        padding: 0 0 0 50px;
+        padding: 0 0 0 0;
+        margin: 0;
     }
     .service .title {
         height: 150px;
@@ -948,11 +949,11 @@ footer p {
 } 
 @media (max-width:380px){
     .service .content {
-        padding: 0 0 0 40px;
+        padding: 0 0 0 30px;
     }
 }
 @media (max-width:350px){
     .service .content {
-        padding: 0 0 0 25px;
+        padding: 0 0 0 20px;
     }
 }
